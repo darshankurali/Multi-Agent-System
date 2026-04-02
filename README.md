@@ -156,6 +156,4 @@ UI            : Streamlit
 Language      : Python 3.10+
 ```
 
----
 
-*Built as a portfolio project demonstrating Agentic AI and Multi-Agent System engineering*
